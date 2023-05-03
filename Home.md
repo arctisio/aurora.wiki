@@ -3,7 +3,7 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 
 ## Models:
 
-* `Neural Network`: Aurora includes a powerful implementation of a neural network, which is a class of models inspired by the structure and function of the human brain. With Aurora's neural network, you can build complex models that can learn from data and make predictions based on patterns in the data.
+* [`Neural Network`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Neural-Network): Aurora includes a powerful implementation of a neural network, which is a class of models inspired by the structure and function of the human brain. With Aurora's neural network, you can build complex models that can learn from data and make predictions based on patterns in the data.
 
 * `LVQ Neural Network`: Aurora also provides an implementation of the Learning Vector Quantization (LVQ) Neural Network, which is a type of supervised learning algorithm. This model is useful for applications such as pattern recognition and classification.
 
