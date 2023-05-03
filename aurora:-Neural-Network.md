@@ -82,9 +82,19 @@ model.save("my_directory");
 ```
 
 ## Load a pre-trained model
+Load from **file**:
 ```java
 NeuralNetworkModel model = null;
 try (ModelLoader loader = new ModelLoader(new File("my_directory"))) {
   model = loader.load(NeuralNetworkModel.class);
+}
+```
+Load from **URL**:
+```java
+NeuralNetworkModel model = null;
+try (ModelLoader loader = new ModelLoader(new URL("my_model_url"))) {
+  model = loader.load(NeuralNetworkModel.class);
+} catch (MalformedURLException e) {
+  throw new RuntimeException(e);
 }
 ```
