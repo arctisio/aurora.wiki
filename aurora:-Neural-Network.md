@@ -54,6 +54,10 @@ Printing comes with **attributes**, providing information about the training pro
 ```
 [###########====================] Loss: 5.3310587149957474E-20 | Stage: 34 | Accuracy: 99.97835414449399 | Time left: 10.4s | Epoch: 3400000 (|)
 ```
+## Predict
+```java
+double[] output = nn.predict(new double[]{0.1, 0.9}); // output should be close to 0.9 since we trained the output to be 1
+```
 
 ## Evaluate your model
 Create a **Test Set**:
