@@ -38,6 +38,11 @@ double[][] outputs = { // 1 output
 ```java
 nn.train(inputs, outputs);
 ```
+**Train** asynchronously:
+```java
+new Thread(() -> nn.train(inputs, outputs)).start();
+nn.onCompletion(network -> System.out.println("Finished training!")); // Support for threading - consumer is accepted when training is finished
+```
 
 **Printing**:
 Printing comes with **attributes**, providing information about the training process:
