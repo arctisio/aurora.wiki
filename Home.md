@@ -7,7 +7,7 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 
 * [`LVQ Neural Network`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-LVQ-Neural-Network): Aurora also provides an implementation of the Learning Vector Quantization (LVQ) Neural Network, which is a type of supervised learning algorithm. This model is useful for applications such as pattern recognition and classification.
 
-* `Linear Regression`: Aurora includes an implementation of linear regression, which is a type of model that predicts a continuous value based on input features. Linear regression is a popular algorithm in machine learning and is used in a variety of applications such as predicting stock prices and weather forecasting.
+* [`Linear Regression`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Linear-Regression): Aurora includes an implementation of linear regression, which is a type of model that predicts a continuous value based on input features. Linear regression is a popular algorithm in machine learning and is used in a variety of applications such as predicting stock prices and weather forecasting.
 
 * `Logistical Regression`: Aurora also provides an implementation of logistic regression, which is a type of model used to predict binary outcomes. Logistic regression is useful for applications such as medical diagnosis and spam filtering.
 
