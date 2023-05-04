@@ -9,7 +9,7 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 
 * [`Linear Regression`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Linear-Regression): Aurora includes an implementation of linear regression, which is a type of model that predicts a continuous value based on input features. Linear regression is a popular algorithm in machine learning and is used in a variety of applications such as predicting stock prices and weather forecasting.
 
-* `Logistic Regression`: Aurora also provides an implementation of logistic regression, which is a type of model used to predict binary outcomes. Logistic regression is useful for applications such as medical diagnosis and spam filtering.
+* [`Logistic Regression`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Logistic-Regression): Aurora also provides an implementation of logistic regression, which is a type of model used to predict binary outcomes. Logistic regression is useful for applications such as medical diagnosis and spam filtering.
 
 * `Clustering`: Aurora provides an implementation of clustering, which is a type of unsupervised learning algorithm. With clustering, you can group data points into clusters based on their similarity.
 
