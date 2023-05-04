@@ -16,7 +16,7 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 * `Decision Tree`: Aurora also includes an implementation of decision trees, which are a type of model that make predictions by recursively partitioning the input space. Decision trees are useful for applications such as credit risk analysis and customer segmentation.
 
 ## Features
-* `Model Loading`: Aurora provides a model loading functionality that allows you to load pre-trained models from disk, http, or from a Json string. This feature can save you time and effort in training your models, especially if you have a large dataset.
+* `Model Loading`: Aurora provides a model loading functionality that allows you to load pre-trained models from disk, HTTP, or from a JSON string. This feature can save you time and effort in training your models, especially if you have a large dataset.
 
 * `Model Storing`: Aurora also provides a model storing functionality that allows you to save your trained models to disk. This feature can help you reuse your models in the future or deploy them to production environments.
 
@@ -26,4 +26,4 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 
 * `Hyperparameter Tuning`: Aurora provides a hyperparameter tuning framework that allows you to automatically search for the best hyperparameters for your machine learning models. This feature can save you time and effort in fine-tuning your models.
 
-In summary, Aurora is a comprehensive Java-based machine learning framework that provides several models and features to help you build, evaluate, and deploy your machine learning models. With Aurora, you can streamline your machine learning workflow and make more accurate predictions.
+In summary, Aurora is a comprehensive Java-based machine-learning framework that provides several models and features to help you build, evaluate, and deploy your machine learning models. With Aurora, you can streamline your machine learning workflow and make more accurate predictions.
