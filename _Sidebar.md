@@ -1,5 +1,7 @@
 ## Aurora
 * [Home](https://github.com/AcaiSoftware/aurora/wiki)
+  * [Models](https://github.com/AcaiSoftware/aurora/wiki#models)
+  * [Features](https://github.com/AcaiSoftware/aurora/wiki#features)
 
 ## Models
 * [Neural Network](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Neural-Network)
