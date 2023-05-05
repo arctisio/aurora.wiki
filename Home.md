@@ -13,7 +13,7 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 
 * `Clustering`: Aurora provides an implementation of clustering, which is a type of unsupervised learning algorithm. With clustering, you can group data points into clusters based on their similarity.
 
-* `Decision Tree`: Aurora also includes an implementation of decision trees, which are a type of model that make predictions by recursively partitioning the input space. Decision trees are useful for applications such as credit risk analysis and customer segmentation.
+* [`Decision Tree`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Decision-Tree): Aurora also includes an implementation of decision trees, which are a type of model that make predictions by recursively partitioning the input space. Decision trees are useful for applications such as credit risk analysis and customer segmentation.
 
 ## Features
 * [`Model Loading`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Loading): Aurora provides a model loading functionality that allows you to load pre-trained models from disk, HTTP, or from a JSON string. This feature can save you time and effort in training your models, especially if you have a large dataset.
