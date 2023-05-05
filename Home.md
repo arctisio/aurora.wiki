@@ -18,7 +18,7 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 ## Features
 * [`Model Loading`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Loading): Aurora provides a model loading functionality that allows you to load pre-trained models from disk, HTTP, or from a JSON string. This feature can save you time and effort in training your models, especially if you have a large dataset.
 
-* `Model Storing`: Aurora also provides a model storing functionality that allows you to save your trained models to disk. This feature can help you reuse your models in the future or deploy them to production environments.
+* [`Model Storing`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Storing): Aurora also provides a model storing functionality that allows you to save your trained models to disk. This feature can help you reuse your models in the future or deploy them to production environments.
 
 * `Model Evaluation`: Aurora provides several metrics for evaluating the performance of your machine learning models, including accuracy, precision, recall, and F1-score. These metrics can help you identify areas for improvement in your models.
 
