@@ -38,7 +38,7 @@ try (ModelLoader loader = new ModelLoader("my_json")) {
 ## Using a pre-trained Model
 The model comes with the same functionality as a **Trainable**
 so with the loaded **NeuralNetworkModel**
-we can do following:
+we can do the following:
 ```java
 double[] input = new double[]{1, 2, 3};
 double[] output = model.predict(input);
