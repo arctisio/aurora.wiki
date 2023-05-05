@@ -3,7 +3,7 @@ The Decision Tree is built by passing a list of maps as the training data, with 
 ```java
 DecisionTree<String> tree = new DecisionTree<>(data, targetAttribute);
 ```
-Or construct an empty **DecisionTree**:
+Or build an empty **DecisionTree**:
 ```java
 DecisionTree<String> tree = new DecisionTree<>();
 ```
