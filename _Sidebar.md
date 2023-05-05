@@ -13,3 +13,4 @@
 ## Features
 * [Model Loading](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Loading)
 * [Model Storing](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Storing)
+* [Model Evaluation](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Evaluation)
