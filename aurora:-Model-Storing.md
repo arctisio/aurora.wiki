@@ -3,6 +3,7 @@ The **ModelStoring** supports saving all models with the `Model` implementation
 such as `NeuralNetworkModel`, `LinearRegressionModel`, etc.
 
 In this example, we'll be storing a [`Neural Network`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Neural-Network) model
+
 The model we're using in this example:
 ```java
 NeuralNetworkTrainer nn = new NeuralNetworkBuilder()
