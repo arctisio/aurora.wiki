@@ -2,7 +2,7 @@
 The **ModelStoring** supports saving all models with the `Model` implementation
 such as `NeuralNetworkModel`, `LinearRegressionModel`, etc.
 
-In this example, we'll be loading a [`Neural Network`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Neural-Network) model
+In this example, we'll be storing a [`Neural Network`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Neural-Network) model
 The model we're using in this example:
 ```java
 NeuralNetworkTrainer nn = new NeuralNetworkBuilder()
@@ -11,7 +11,7 @@ NeuralNetworkTrainer nn = new NeuralNetworkBuilder()
 ```
 
 ### Convert trainable to model
-If the model is unnamed, or already has been named, you can do the following:
+If the model is unnamed or already has been named, you can do the following:
 ```java
 Model model = nn.toModel();
 ```
