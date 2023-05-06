@@ -20,8 +20,9 @@ HyperparameterTuning tuning = new HyperparameterTuningBuilder()
       .layers(1, 2) // min --> max
       .build())
     .parallel() // optional - parallelizes the tuning process on multiple threads
-    .evaluator(new CrossValidator(4, new BestAccuracyEvaluator()))) // choose your evaluator, in this case we use a cross validator with 4 folds for the best accuracy
-  .processor(tune -> new NeuralNetworkBuilder() // this can be any trainable model, in this case we use a neural network
+    .evaluator(new CrossValidator(4, new BestAccuracyEvaluator()))) // Choose your evaluator, in this case, we use a cross-validator with 4 folds for the best accuracy
+  .processor(tune -> new NeuralNetworkBuilder() // This can be any trainable model, in this case, we use a neural network
+    // The tune represents the current processing tune, so the learningRate could be any value from 0.01 to 0.1
     .learningRate(tune.learningRate()) // use the tune for the learning rate
     .epochs(tune.epochs()) // use the tune for the epochs
     .layers(mapper -> mapper
