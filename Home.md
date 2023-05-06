@@ -24,6 +24,6 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 
 * [`Model Benchmarking`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Benchmarking): Aurora provides a benchmarking framework that allows you to compare the performance of different machine learning models on a given dataset. This feature can help you select the best model for your application.
 
-* `Hyperparameter Tuning`: Aurora provides a hyperparameter tuning framework that allows you to automatically search for the best hyperparameters for your machine learning models. This feature can save you time and effort in fine-tuning your models.
+* [`Hyperparameter Tuning`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Hyperparameter-Tuning): Aurora provides a hyperparameter tuning framework that allows you to automatically search for the best hyperparameters for your machine learning models. This feature can save you time and effort in fine-tuning your models.
 
 In summary, Aurora is a comprehensive Java-based machine-learning framework that provides several models and features to help you build, evaluate, and deploy your machine learning models. With Aurora, you can streamline your machine learning workflow and make more accurate predictions.
