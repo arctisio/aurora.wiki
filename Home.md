@@ -22,7 +22,7 @@ Welcome to the home wiki of **Aurora** - a Java-based **Machine Learning** Frame
 
 * [`Model Evaluation`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Evaluation): Aurora provides several metrics for evaluating the performance of your machine learning models, including accuracy, precision, recall, and F1-score. These metrics can help you identify areas for improvement in your models.
 
-* `Model Benchmarking`: Aurora provides a benchmarking framework that allows you to compare the performance of different machine learning models on a given dataset. This feature can help you select the best model for your application.
+* [`Model Benchmarking`](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Benchmarking): Aurora provides a benchmarking framework that allows you to compare the performance of different machine learning models on a given dataset. This feature can help you select the best model for your application.
 
 * `Hyperparameter Tuning`: Aurora provides a hyperparameter tuning framework that allows you to automatically search for the best hyperparameters for your machine learning models. This feature can save you time and effort in fine-tuning your models.
 
