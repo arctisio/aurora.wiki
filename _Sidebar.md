@@ -15,3 +15,4 @@
 * [Model Storing](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Storing)
 * [Model Evaluation](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Evaluation)
 * [Model Benchmarking](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Model-Benchmarking)
+* [Hyperparameter Tuning](https://github.com/AcaiSoftware/aurora/wiki/aurora:-Hyperparameter-Tuning)
